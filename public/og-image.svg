@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="DYNAMIC. — Never miss a lead. AI agents, automations, websites and stores.">
+  <defs>
+    <pattern id="cobalt-grid" width="80" height="80" patternUnits="userSpaceOnUse">
+      <path d="M 80 0 L 0 0 0 80" fill="none" stroke="#365CFF" stroke-opacity="0.22" stroke-width="1" />
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="#111318" />
+  <rect width="1200" height="630" fill="url(#cobalt-grid)" />
+  <rect x="40" y="40" width="1120" height="550" rx="16" fill="none" stroke="#2A2E37" stroke-width="1.5" />
+  <g transform="translate(88, 128)">
+    <text
+      x="0"
+      y="0"
+      fill="#FFFFFF"
+      font-family="Space Grotesk, sans-serif"
+      font-size="40"
+      font-weight="700"
+      letter-spacing="-0.03em"
+    >DYNAMIC<tspan fill="#365CFF">.</tspan></text>
+  </g>
+  <line x1="88" y1="168" x2="224" y2="168" stroke="#365CFF" stroke-width="2" />
+  <text
+    x="88"
+    y="340"
+    fill="#FFFFFF"
+    font-family="Bricolage Grotesque, sans-serif"
+    font-size="88"
+    font-weight="700"
+    letter-spacing="-0.035em"
+  >Never miss a lead.</text>
+  <text
+    x="88"
+    y="416"
+    fill="#A9B0BD"
+    font-family="Instrument Sans, sans-serif"
+    font-size="30"
+    font-weight="400"
+  >AI agents, automations, websites &amp; stores.</text>
+  <line x1="88" y1="520" x2="1112" y2="520" stroke="#2A2E37" stroke-width="1" />
+  <circle cx="96" cy="552" r="5" fill="#FFB547" />
+  <text
+    x="114"
+    y="558"
+    fill="#A9B0BD"
+    font-family="Instrument Sans, sans-serif"
+    font-size="20"
+    font-weight="500"
+  >After closing time, every enquiry still gets answered.</text>
+</svg>

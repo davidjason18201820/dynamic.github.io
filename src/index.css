@@ -1,0 +1,216 @@
+@import "tailwindcss";
+
+@theme {
+  /* Named colour tokens */
+  --color-night: #111318;
+  --color-day: #F7F8FA;
+  --color-surface: #FFFFFF;
+  --color-action: #365CFF;
+  --color-action-hover: #294CE0;
+  --color-ink: #111318;
+  --color-ink-dark: #FFFFFF;
+  --color-secondary-light: #687080;
+  --color-secondary-dark: #A9B0BD;
+  --color-lamp: #FFB547;
+  --color-success: #1F8A5B;
+  --color-error: #C93B3B;
+  --color-border-light: #E3E6EC;
+  --color-border-dark: #2A2E37;
+
+  /* Font families */
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-wordmark: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+
+  /* Shape scale */
+  --radius-input: 6px;
+  --radius-card: 12px;
+  --radius-button: 9999px;
+
+  /* Motion */
+  --ease-settle: cubic-bezier(0.16, 1, 0.3, 1);
+  --duration-hover: 180ms;
+  --duration-ui: 320ms;
+  --duration-max: 500ms;
+
+  /* Layout */
+  --container-max: 1200px;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-night);
+    color: var(--color-ink);
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    font-family: var(--font-body);
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+    margin: 0;
+  }
+
+  /* 2px visible cobalt focus ring across interactive controls */
+  :where(a, button, input, select, textarea, [tabindex]):focus-visible {
+    outline: 2px solid var(--color-action);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+/* Wordmark period pulse: only active while the AI is speaking or working */
+@keyframes periodPulse {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.38;
+    transform: scale(1.18);
+  }
+}
+
+.wordmark-period-active {
+  display: inline-block;
+  transform-origin: center;
+  animation: periodPulse 1.1s var(--ease-settle) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wordmark-period-active {
+    animation: none;
+    opacity: 1;
+  }
+}
+
+/* Subtle architectural transition seam from 6 PM (#111318) to 8 AM (#F7F8FA) */
+.dusk-to-dawn-seam {
+  background-color: var(--color-night);
+  background-image: linear-gradient(
+    to bottom,
+    #111318 0%,
+    #1b1f29 28%,
+    #313847 52%,
+    #8891a1 74%,
+    #d6dbe3 88%,
+    #f7f8fa 100%
+  );
+}
+
+/* Fine cobalt drafting grid for the 1200x630 social card preview */
+.cobalt-line-grid {
+  background-image:
+    linear-gradient(to right, rgba(54, 92, 255, 0.22) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(54, 92, 255, 0.22) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Native accessible range slider for the 6 PM -> 8 AM night clock */
+.night-clock-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 44px;
+  background: transparent;
+  cursor: pointer;
+  touch-action: pan-y;
+}
+
+.night-clock-slider::-webkit-slider-runnable-track {
+  height: 2px;
+  background: var(--slider-track-color, #2A2E37);
+  border-radius: 9999px;
+}
+
+.night-clock-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 20px;
+  width: 20px;
+  border-radius: 9999px;
+  background: #365CFF;
+  border: 2px solid #FFFFFF;
+  margin-top: -9px;
+  transition: transform 160ms var(--ease-settle);
+}
+
+.night-clock-slider:active::-webkit-slider-thumb {
+  transform: scale(1.12);
+}
+
+.night-clock-slider::-moz-range-track {
+  height: 2px;
+  background: var(--slider-track-color, #2A2E37);
+  border-radius: 9999px;
+}
+
+.night-clock-slider::-moz-range-thumb {
+  height: 20px;
+  width: 20px;
+  border-radius: 9999px;
+  background: #365CFF;
+  border: 2px solid #FFFFFF;
+}
+
+.night-clock-slider:focus-visible {
+  outline: 2px solid #365CFF;
+  outline-offset: 4px;
+  border-radius: 6px;
+}
+
+/* Slowly drawn cobalt lines on the /about founder card */
+@keyframes cobaltTrace {
+  0% {
+    stroke-dashoffset: 680;
+    opacity: 0.35;
+  }
+  50% {
+    stroke-dashoffset: 0;
+    opacity: 0.85;
+  }
+  100% {
+    stroke-dashoffset: -680;
+    opacity: 0.35;
+  }
+}
+
+.cobalt-draw-line {
+  stroke-dasharray: 680;
+  stroke-dashoffset: 680;
+  animation: cobaltTrace 12s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cobalt-draw-line {
+    animation: none;
+    stroke-dashoffset: 0;
+    opacity: 0.55;
+  }
+}

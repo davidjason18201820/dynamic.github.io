@@ -1,0 +1,6 @@
+{
+  "name": "DYNAMIC.",
+  "description": "Never miss a lead. AI agents, automations, websites and online stores built by DYNAMIC.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

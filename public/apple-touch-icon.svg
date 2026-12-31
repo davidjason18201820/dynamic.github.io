@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" width="180" height="180" role="img" aria-label="DYNAMIC. Apple touch icon">
+  <rect width="180" height="180" rx="40" fill="#111318" />
+  <rect x="1.5" y="1.5" width="177" height="177" rx="38.5" fill="none" stroke="#2A2E37" stroke-width="3" />
+  <path
+    d="M46 47H78.5C103.8 47 118.2 62.2 118.2 90C118.2 117.8 103.8 133 78.5 133H46V47ZM66.4 64.5V115.5H77.6C90.9 115.5 97.2 107.6 97.2 90C97.2 72.4 90.9 64.5 77.6 64.5H66.4Z"
+    fill="#FFFFFF"
+  />
+  <circle cx="135.5" cy="122" r="11.5" fill="#365CFF" />
+</svg>

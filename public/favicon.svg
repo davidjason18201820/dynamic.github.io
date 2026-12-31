@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="DYNAMIC. favicon">
+  <rect width="64" height="64" rx="14" fill="#111318" />
+  <rect x="0.75" y="0.75" width="62.5" height="62.5" rx="13.25" fill="none" stroke="#2A2E37" stroke-width="1.5" />
+  <path
+    d="M17 17H28.5C37.4 17 42.5 22.3 42.5 32C42.5 41.7 37.4 47 28.5 47H17V17ZM24.2 23.2V40.8H28.2C32.9 40.8 35.1 38.1 35.1 32C35.1 25.9 32.9 23.2 28.2 23.2H24.2Z"
+    fill="#FFFFFF"
+  />
+  <circle cx="48.5" cy="43.2" r="4.2" fill="#365CFF" />
+</svg>
